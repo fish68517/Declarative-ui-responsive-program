@@ -97,6 +97,16 @@ class MainActivity : ComponentActivity() {
     }
 
 
+    /**
+     * SearchBar 函数: 这是一个专门用于构建搜索框 UI 的可组合函数（Composable）。
+     * OutlinedTextField: 这是构成搜索框核心视觉的组件。它是一个来自 Material 3 设计库的带有轮廓边框的文本输入框。
+     * 调用位置: 这个 SearchBar 函数在 WeatherScreen 函数的 Column 布局中被调用，从而显示在屏幕的上方。
+     *
+     *  @param onSearch 一个函数类型的参数，当用户在搜索框中输入城市名并按下搜索键时会被调用，传递用户输入的文本。
+     *  @OptIn(ExperimentalMaterial3Api::class) 注解: 这个注解表示我们正在使用 Material 3 库中的实验性 API。OutlinedTextField 目前仍处于实验阶段，因此需要这个注解来避免编译警告。
+     *  @Composable 注解: 这个注解表明 SearchBar 是一个可组合函数，可以在 Jetpack Compose 的 UI 树中使用。
+     */
+
     @OptIn(ExperimentalMaterial3Api::class)
     @Composable
     fun SearchBar(onSearch: (String) -> Unit) {
