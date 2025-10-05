@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "SimpleWeather"
+rootProject.name = "声明式UI响应式编程"
 include(":app")
  
